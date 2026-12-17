@@ -1,0 +1,45 @@
+name: Tell us about a request that gets lost
+description: What goes missing where you work, and where it tends to happen
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everyone can read this, and copies may be kept.** Do not include names, contact details, case numbers or anything about a real person's case.
+
+        nac is planned, not built, and this is not a way to get help with a case. If somebody is in danger, call 999.
+  - type: dropdown
+    id: where
+    attributes:
+      label: What kind of organisation is it?
+      options:
+        - Charity
+        - Council
+        - School
+        - College or university
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: What kind of request gets lost?
+      description: The kind of request, not a real case. For example, "offers to volunteer".
+    validations:
+      required: true
+  - type: textarea
+    id: step
+    attributes:
+      label: Where does it usually get lost?
+      description: For example, when it is passed on, or when somebody is away.
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What have we got wrong?
+      description: Anything in our stories or design that does not match your experience.
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Before you send
+      options:
+        - label: I have left out names, contact details and case details
+          required: true
